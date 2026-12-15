@@ -63,7 +63,7 @@ OSU Percentage Scale	LETTER GRADE
 73% - 77%	C
 70% - 73%	C-
 67% - 70%	D+
-60% - 76%	D
+60% - 67%	D
 0%	E
 
 Religious Accommodations
